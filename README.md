@@ -43,4 +43,29 @@ npm start -- publish fully-reviewed.json publication-plan.json --out history-not
 | measure、gate、regression | 按已检查的人工标注范围核对提取效果 |
 | reconcile | 合并两份已核对的同一台账并报告回单冲突 |
 
+## 称谓地区消歧（同年同称的“阮馆主”）
+
+史料索引中同一称谓在同一年可能指不同地区的两个人（虚构样例：昭宁三年「阮馆主」在榆渡指阮峥、在北庭指阮岫）。地区消歧台（`src/alias/`）把剧组换场单的地区与原稿出处、索引登记、字幕批次和回单作为独立台账处理：
+
+- 一条登记 = 原词 + 年份 + 地区 + 人物 + 使用习惯 + 换场单 + 可逐字定位的来源引文；同词同年同地区之外的碰撞按地区分流。
+- 地点证据分三级：台词同句明确事件地（含“我在榆渡听说，北庭的阮馆主……”这类发言地与事件地分离的句子，按事件地检查）；本句无地名时回点到相邻字幕中给出地点的那段并保留坐标链；都不明确时保留全部候选人，即使某一人文献更多也不直接落指。
+- 字幕已写本名、且原文引文逐字同时包含旧称与本名时，清单给出 `disambiguation` 帮助段落（文献、版本、出处、坐标与引文）。
+- 撤销一条登记后重算整批清单，`recheck.pullback` 只列现在无法确认（`became-unconfirmable`）或指向/候选变化（`pointer-changed`）的片段；未受影响片段行指纹不变。
+- 撤销后到达的回单按当前清单分流：签署已撤销旧人选的写入 `retained` 留存给编辑查阅；条目指纹与当前清单一致且签署当前指向的收回入账；依据已变或人选不符的转 `needs-rereview`。重复导回幂等，台账带 sha256 完整性摘要。
+
+命令（输入均为 JSON，参数校验与主台账一致）：
+
+```sh
+npm run demo   # 重放 samples/ruan-guanzhu/ 的交叉样例，生成全部 JSON 与《清单前后对照.md》
+npm test       # tests/alias.test.ts 覆盖四种交叉样例、撤销拉回、回单分流与 CLI 全程
+
+npm start -- alias-prepare 案例.json --out alias-desk.json
+npm start -- alias-checklist alias-desk.json
+npm start -- alias-dispatch alias-desk.json 核对计划.json --out alias-sheet.json
+npm start -- alias-revoke alias-desk.json 撤销决定.json --out alias-desk-after.json
+npm start -- alias-receive alias-desk-after.json alias-sheet.json 回单批次.json --out alias-desk-received.json
+```
+
+`tests/alias-fixture.ts` 定义 X1–X6 六个片段（同年同称榆渡/北庭直写、台词只提外地、邻句地点回点、就地自报本名、没有可用地点）与撤销前后两批回单；`samples/ruan-guanzhu/清单前后对照.md` 是实际运行生成的清单前后变化与回单处置说明。
+
 词语识别适用于本项目已登记的关系、纪年和别名。面对缺少证据或暂时无法解析的关系，编辑可查看疑点和原文，再决定如何补充材料。

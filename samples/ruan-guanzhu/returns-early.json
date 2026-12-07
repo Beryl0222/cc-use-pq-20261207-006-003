@@ -1,0 +1,39 @@
+{
+  "ticket": "rg-ticket-01",
+  "sheetFingerprint": "0447b04c74257a23d907c2483ea70d25d22f3238863565f0fd1586b592e2b33e",
+  "at": "2026-12-05T09:00:00.000Z",
+  "answers": [
+    {
+      "row": "X1",
+      "reviewer": "clerk-a",
+      "choice": "reg-yudu",
+      "disposition": "approve",
+      "note": "同句明写榆渡，与 HC-YD-01 及馆志引文一致",
+      "rowFingerprint": "3e932dba2af73bcc811913521b6760d9b977f5fc344eb623df86273fa806b551"
+    },
+    {
+      "row": "X4",
+      "reviewer": "clerk-a",
+      "choice": "reg-yudu",
+      "disposition": "approve",
+      "note": "前一句“榆渡的春雨”给出地点，回点成立",
+      "rowFingerprint": "48ec5262fdc57c95b78237740c2d12951efea38c67c7584be6a76eb466361c86"
+    },
+    {
+      "row": "X3",
+      "reviewer": "clerk-b",
+      "choice": "reg-beiting",
+      "disposition": "approve",
+      "note": "发言地榆渡；“北庭的阮馆主”是传闻事件地",
+      "rowFingerprint": "6d7acb8942b2240a4a435549b2cddd6bff3fe89e624ccbc5b86cabbbe72fc1f2"
+    },
+    {
+      "row": "X2",
+      "reviewer": "clerk-b",
+      "choice": "reg-beiting",
+      "disposition": "approve",
+      "note": "同句直写北庭，与《北庭识略》一致",
+      "rowFingerprint": "3824057cabc49f58aef6bb99dd63f7078b005127de1275024abe0e25d0c7efec"
+    }
+  ]
+}

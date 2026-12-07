@@ -1,0 +1,55 @@
+{
+  "ticket": "rg-ticket-01",
+  "sheetFingerprint": "0447b04c74257a23d907c2483ea70d25d22f3238863565f0fd1586b592e2b33e",
+  "at": "2026-12-07T11:30:00.000Z",
+  "answers": [
+    {
+      "row": "X1",
+      "reviewer": "editor-ding",
+      "choice": "reg-yudu",
+      "disposition": "approve",
+      "note": "仍按榆渡条签阮峥",
+      "rowFingerprint": "3e932dba2af73bcc811913521b6760d9b977f5fc344eb623df86273fa806b551"
+    },
+    {
+      "row": "X4",
+      "reviewer": "editor-ding",
+      "choice": "reg-yudu",
+      "disposition": "hold",
+      "note": "邻句回点虽在榆渡，但登记已撤，挂起待查",
+      "rowFingerprint": "48ec5262fdc57c95b78237740c2d12951efea38c67c7584be6a76eb466361c86"
+    },
+    {
+      "row": "X5",
+      "reviewer": "editor-ji",
+      "choice": "reg-yudu",
+      "disposition": "approve",
+      "note": "字幕自报阮峥，馆志“阮馆主阮峥”互证",
+      "rowFingerprint": "c280f37680ce251a2bca7e8a01559a2ca84f4a1d9d88af1a87398ca2d5a2b663"
+    },
+    {
+      "row": "X6",
+      "reviewer": "editor-geng",
+      "choice": "reg-yudu",
+      "disposition": "approve",
+      "note": "全句无地点，凭印象先签榆渡人选",
+      "rowFingerprint": "375daf1cdcc8c8a86d4a77b49a8e2c8f836e910c603975553eded6aa2a08f4b6"
+    },
+    {
+      "row": "X3",
+      "reviewer": "editor-wu",
+      "choice": "reg-beiting",
+      "disposition": "approve",
+      "note": "事件地北庭，撤销榆渡条不影响本片段",
+      "rowFingerprint": "6d7acb8942b2240a4a435549b2cddd6bff3fe89e624ccbc5b86cabbbe72fc1f2"
+    },
+    {
+      "row": "X2",
+      "reviewer": "editor-wu",
+      "choice": "reg-beiting",
+      "disposition": "approve",
+      "note": "北庭直称，依据与人选均无变化",
+      "rowFingerprint": "3824057cabc49f58aef6bb99dd63f7078b005127de1275024abe0e25d0c7efec"
+    }
+  ]
+}

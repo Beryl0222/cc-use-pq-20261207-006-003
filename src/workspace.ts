@@ -21,6 +21,8 @@ import {releaseRegister,releaseHistory} from './edition/register.js';
 
 import {reconcile} from './review/reconcile.js';
 
+import {aliasChecklist,dispatchAlias,prepareAlias,receiveAliasReturns,readAliasDesk,revokeAlias} from './alias/index.js';
+
 type Entry={args:string[];use:(input:unknown[])=>unknown};
 export const table={
   import:{args:['作品'],use:([raw])=>prepare(raw)},
@@ -54,7 +56,13 @@ export const table={
   register:{args:['台账','登记册','登记详情'],use:([desk,register,record])=>releaseRegister(readDesk(desk),register,record)},
   'release-history':{args:['登记册','版次条件'],use:([register,query])=>releaseHistory(register,query)},
   reconcile:{args:['原台账','另一份台账','合并登记'],use:([left,right,query])=>reconcile(readDesk(left),readDesk(right),query)},
-  gate:{args:['台账','人工标注','核验指标'],use:([desk,labels,policy])=>gate(readDesk(desk),labels,policy)}
+  gate:{args:['台账','人工标注','核验指标'],use:([desk,labels,policy])=>gate(readDesk(desk),labels,policy)},
+  'alias-prepare':{args:['称谓案例'],use:([raw])=>prepareAlias(raw)},
+  'alias-checklist':{args:['称谓台账'],use:([desk])=>aliasChecklist(readAliasDesk(desk))},
+  'alias-revoke':{args:['称谓台账','撤销决定'],use:([desk,decision])=>revokeAlias(readAliasDesk(desk),decision)},
+  'alias-dispatch':{args:['称谓台账','核对计划'],use:([desk,plan])=>dispatchAlias(readAliasDesk(desk),plan)},
+  'alias-receive':{args:['称谓台账','称谓核对单','回单批次'],
+    use:([desk,sheet,batch])=>receiveAliasReturns(readAliasDesk(desk),sheet,batch)}
 } satisfies Record<string,Entry>;
 export type Action=keyof typeof table;
 export function isAction(v:string):v is Action{

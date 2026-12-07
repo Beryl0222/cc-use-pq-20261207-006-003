@@ -1,0 +1,1150 @@
+{
+  "schema": 1,
+  "kind": "alias-check-sheet",
+  "ticket": "rg-ticket-01",
+  "deskFingerprint": "8334277e7b9e7c9f66a79cf598531cf83f8bbd077c66bbf3f1c89941d05e7f1e",
+  "word": "阮馆主",
+  "year": 822,
+  "rows": [
+    {
+      "id": "X2",
+      "rowFingerprint": "3824057cabc49f58aef6bb99dd63f7078b005127de1275024abe0e25d0c7efec",
+      "row": {
+        "id": "X2",
+        "sceneId": "sc-beiting-market",
+        "sceneTitle": "北庭马市",
+        "cue": {
+          "id": "X2",
+          "at": 1500,
+          "ends": 3200,
+          "form": "narrator",
+          "speaker": null,
+          "text": "北庭的阮馆主送来一批马缰。"
+        },
+        "hit": {
+          "start": 3,
+          "end": 6,
+          "quote": "阮馆主"
+        },
+        "originalWord": "阮馆主",
+        "location": {
+          "route": "explicit-line",
+          "eventPlace": {
+            "placeId": "place-beiting",
+            "name": "北庭",
+            "cueId": "X2",
+            "span": {
+              "start": 0,
+              "end": 2,
+              "quote": "北庭"
+            },
+            "role": "event",
+            "evidence": "inline"
+          },
+          "speakingPlace": null,
+          "mentions": [
+            {
+              "placeId": "place-beiting",
+              "name": "北庭",
+              "cueId": "X2",
+              "span": {
+                "start": 0,
+                "end": 2,
+                "quote": "北庭"
+              },
+              "role": "event",
+              "evidence": "inline"
+            }
+          ],
+          "trace": [
+            {
+              "cueId": "X2",
+              "relation": "same-cue",
+              "text": "北庭的阮馆主送来一批马缰。",
+              "span": {
+                "start": 0,
+                "end": 2,
+                "quote": "北庭"
+              },
+              "quote": "北庭"
+            }
+          ],
+          "sheet": {
+            "id": "sheet-beiting-01",
+            "region": "北庭",
+            "origin": "剧组换场单 HC-BT-02（标地区北庭；原稿出处《北庭识略》马市条）"
+          }
+        },
+        "status": "resolved",
+        "via": "region-explicit",
+        "pointer": {
+          "registrationId": "reg-beiting",
+          "person": {
+            "id": "ruan-xiu",
+            "name": "阮岫"
+          },
+          "region": "北庭"
+        },
+        "reason": null,
+        "candidates": [
+          {
+            "registrationId": "reg-beiting",
+            "person": {
+              "id": "ruan-xiu",
+              "name": "阮岫"
+            },
+            "year": 822,
+            "region": "北庭",
+            "habit": "北庭马市使用习惯：多作“北庭的阮馆主”；榆渡角色转述外地事时，北庭作为事件发生地出现",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-beiting-01",
+              "region": "北庭",
+              "origin": "剧组换场单 HC-BT-02（标地区北庭；原稿出处《北庭识略》马市条）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-bt-region",
+                "sourceId": "beiting-zhilue",
+                "edition": "bing-ben",
+                "credit": "拟造《北庭识略》马市条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 17,
+                  "quote": "昭宁三年，北庭阮馆主阮岫主马市之约"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 29,
+                  "quote": "昭宁三年，北庭阮馆主阮岫主马市之约，护商队东归。\n北庭阮馆"
+                }
+              },
+              {
+                "citationId": "cit-bt-name",
+                "sourceId": "beiting-zhilue",
+                "edition": "bing-ben",
+                "credit": "拟造《北庭识略》马市条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 25,
+                  "end": 36,
+                  "quote": "北庭阮馆主阮岫，字云壑"
+                },
+                "context": {
+                  "start": 13,
+                  "end": 42,
+                  "quote": "马市之约，护商队东归。\n北庭阮馆主阮岫，字云壑，世居庭州。"
+                }
+              },
+              {
+                "citationId": "cit-bt-extra",
+                "sourceId": "beiting-nianpu",
+                "edition": "ding-chao",
+                "credit": "拟造《北庭年谱》昭宁三年六月条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 7,
+                  "end": 22,
+                  "quote": "北庭阮馆主阮岫与商队立约于马市"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 23,
+                  "quote": "昭宁三年六月，北庭阮馆主阮岫与商队立约于马市。"
+                }
+              },
+              {
+                "citationId": "cit-sheet-bt-02",
+                "sourceId": "sheet-bt-source",
+                "edition": "crew-hc02",
+                "credit": "剧组换场单 HC-BT-02（地区：北庭；原稿出处：《北庭识略》马市条）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：北庭"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-02\n场次：北庭马市\n地区：北庭\n原稿出处：《北庭识略》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-bt-name",
+              "sourceId": "beiting-zhilue",
+              "edition": "bing-ben",
+              "credit": "拟造《北庭识略》马市条",
+              "span": {
+                "start": 25,
+                "end": 36,
+                "quote": "北庭阮馆主阮岫，字云壑"
+              }
+            },
+            "basisCount": 4
+          }
+        ],
+        "revokedMatches": [],
+        "captionName": null,
+        "disambiguation": null,
+        "rowFingerprint": "3824057cabc49f58aef6bb99dd63f7078b005127de1275024abe0e25d0c7efec"
+      }
+    },
+    {
+      "id": "X6",
+      "rowFingerprint": "375daf1cdcc8c8a86d4a77b49a8e2c8f836e910c603975553eded6aa2a08f4b6",
+      "row": {
+        "id": "X6",
+        "sceneId": "sc-misc",
+        "sceneTitle": "杂场·文会（换场单残页）",
+        "cue": {
+          "id": "X6",
+          "at": 3000,
+          "ends": 4800,
+          "form": "narrator",
+          "speaker": null,
+          "text": "这一年，阮馆主在州里办了一场文会。"
+        },
+        "hit": {
+          "start": 4,
+          "end": 7,
+          "quote": "阮馆主"
+        },
+        "originalWord": "阮馆主",
+        "location": {
+          "route": "none",
+          "eventPlace": null,
+          "speakingPlace": null,
+          "mentions": [],
+          "trace": [],
+          "sheet": {
+            "id": "sheet-blank",
+            "region": null,
+            "origin": "剧组换场单 HC-MISC 残页（地区栏空缺；原稿出处仅标《州郡杂录》）"
+          }
+        },
+        "status": "ambiguous",
+        "via": null,
+        "pointer": null,
+        "reason": "台词与邻句均无可回点的地点，同年同称的两个人选全部保留",
+        "candidates": [
+          {
+            "registrationId": "reg-yudu",
+            "person": {
+              "id": "ruan-zheng",
+              "name": "阮峥"
+            },
+            "year": 822,
+            "region": "榆渡",
+            "habit": "榆渡馆内使用习惯：字幕同句直写“榆渡阮馆主”，或由前一句交代榆渡地点后承接；自报本名时与原文“阮馆主阮峥”互证",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-yudu-01",
+              "region": "榆渡",
+              "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-yd-region",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 18,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 30,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关，授徒三十余人。\n榆渡阮"
+                }
+              },
+              {
+                "citationId": "cit-yd-name",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 27,
+                  "end": 38,
+                  "quote": "榆渡阮馆主阮峥，字岳峙"
+                },
+                "context": {
+                  "start": 15,
+                  "end": 50,
+                  "quote": "于东关，授徒三十余人。\n榆渡阮馆主阮峥，字岳峙，本郡人也。\n其年北庭马"
+                }
+              },
+              {
+                "citationId": "cit-sheet-yd-01",
+                "sourceId": "sheet-yudu-source",
+                "edition": "crew-hc01",
+                "credit": "剧组换场单 HC-YD-01（地区：榆渡；原稿出处：《榆渡馆志》卷二）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：榆渡"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-01\n场次：榆渡馆前\n地区：榆渡\n原稿出处：《榆渡馆志》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-yd-name",
+              "sourceId": "yudu-zhiguan",
+              "edition": "jia-ye",
+              "credit": "拟造《榆渡馆志》卷二·东关条",
+              "span": {
+                "start": 27,
+                "end": 38,
+                "quote": "榆渡阮馆主阮峥，字岳峙"
+              }
+            },
+            "basisCount": 3
+          },
+          {
+            "registrationId": "reg-beiting",
+            "person": {
+              "id": "ruan-xiu",
+              "name": "阮岫"
+            },
+            "year": 822,
+            "region": "北庭",
+            "habit": "北庭马市使用习惯：多作“北庭的阮馆主”；榆渡角色转述外地事时，北庭作为事件发生地出现",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-beiting-01",
+              "region": "北庭",
+              "origin": "剧组换场单 HC-BT-02（标地区北庭；原稿出处《北庭识略》马市条）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-bt-region",
+                "sourceId": "beiting-zhilue",
+                "edition": "bing-ben",
+                "credit": "拟造《北庭识略》马市条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 17,
+                  "quote": "昭宁三年，北庭阮馆主阮岫主马市之约"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 29,
+                  "quote": "昭宁三年，北庭阮馆主阮岫主马市之约，护商队东归。\n北庭阮馆"
+                }
+              },
+              {
+                "citationId": "cit-bt-name",
+                "sourceId": "beiting-zhilue",
+                "edition": "bing-ben",
+                "credit": "拟造《北庭识略》马市条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 25,
+                  "end": 36,
+                  "quote": "北庭阮馆主阮岫，字云壑"
+                },
+                "context": {
+                  "start": 13,
+                  "end": 42,
+                  "quote": "马市之约，护商队东归。\n北庭阮馆主阮岫，字云壑，世居庭州。"
+                }
+              },
+              {
+                "citationId": "cit-bt-extra",
+                "sourceId": "beiting-nianpu",
+                "edition": "ding-chao",
+                "credit": "拟造《北庭年谱》昭宁三年六月条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 7,
+                  "end": 22,
+                  "quote": "北庭阮馆主阮岫与商队立约于马市"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 23,
+                  "quote": "昭宁三年六月，北庭阮馆主阮岫与商队立约于马市。"
+                }
+              },
+              {
+                "citationId": "cit-sheet-bt-02",
+                "sourceId": "sheet-bt-source",
+                "edition": "crew-hc02",
+                "credit": "剧组换场单 HC-BT-02（地区：北庭；原稿出处：《北庭识略》马市条）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：北庭"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-02\n场次：北庭马市\n地区：北庭\n原稿出处：《北庭识略》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-bt-name",
+              "sourceId": "beiting-zhilue",
+              "edition": "bing-ben",
+              "credit": "拟造《北庭识略》马市条",
+              "span": {
+                "start": 25,
+                "end": 36,
+                "quote": "北庭阮馆主阮岫，字云壑"
+              }
+            },
+            "basisCount": 4
+          }
+        ],
+        "revokedMatches": [],
+        "captionName": null,
+        "disambiguation": null,
+        "rowFingerprint": "375daf1cdcc8c8a86d4a77b49a8e2c8f836e910c603975553eded6aa2a08f4b6"
+      }
+    },
+    {
+      "id": "X1",
+      "rowFingerprint": "3e932dba2af73bcc811913521b6760d9b977f5fc344eb623df86273fa806b551",
+      "row": {
+        "id": "X1",
+        "sceneId": "sc-yudu-front",
+        "sceneTitle": "榆渡馆前·春",
+        "cue": {
+          "id": "X1",
+          "at": 1000,
+          "ends": 2800,
+          "form": "narrator",
+          "speaker": null,
+          "text": "昭宁三年，榆渡阮馆主开馆授徒。"
+        },
+        "hit": {
+          "start": 7,
+          "end": 10,
+          "quote": "阮馆主"
+        },
+        "originalWord": "阮馆主",
+        "location": {
+          "route": "explicit-line",
+          "eventPlace": {
+            "placeId": "place-yudu",
+            "name": "榆渡",
+            "cueId": "X1",
+            "span": {
+              "start": 5,
+              "end": 7,
+              "quote": "榆渡"
+            },
+            "role": "event",
+            "evidence": "inline"
+          },
+          "speakingPlace": null,
+          "mentions": [
+            {
+              "placeId": "place-yudu",
+              "name": "榆渡",
+              "cueId": "X1",
+              "span": {
+                "start": 5,
+                "end": 7,
+                "quote": "榆渡"
+              },
+              "role": "event",
+              "evidence": "inline"
+            }
+          ],
+          "trace": [
+            {
+              "cueId": "X1",
+              "relation": "same-cue",
+              "text": "昭宁三年，榆渡阮馆主开馆授徒。",
+              "span": {
+                "start": 5,
+                "end": 7,
+                "quote": "榆渡"
+              },
+              "quote": "榆渡"
+            }
+          ],
+          "sheet": {
+            "id": "sheet-yudu-01",
+            "region": "榆渡",
+            "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+          }
+        },
+        "status": "resolved",
+        "via": "region-explicit",
+        "pointer": {
+          "registrationId": "reg-yudu",
+          "person": {
+            "id": "ruan-zheng",
+            "name": "阮峥"
+          },
+          "region": "榆渡"
+        },
+        "reason": null,
+        "candidates": [
+          {
+            "registrationId": "reg-yudu",
+            "person": {
+              "id": "ruan-zheng",
+              "name": "阮峥"
+            },
+            "year": 822,
+            "region": "榆渡",
+            "habit": "榆渡馆内使用习惯：字幕同句直写“榆渡阮馆主”，或由前一句交代榆渡地点后承接；自报本名时与原文“阮馆主阮峥”互证",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-yudu-01",
+              "region": "榆渡",
+              "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-yd-region",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 18,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 30,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关，授徒三十余人。\n榆渡阮"
+                }
+              },
+              {
+                "citationId": "cit-yd-name",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 27,
+                  "end": 38,
+                  "quote": "榆渡阮馆主阮峥，字岳峙"
+                },
+                "context": {
+                  "start": 15,
+                  "end": 50,
+                  "quote": "于东关，授徒三十余人。\n榆渡阮馆主阮峥，字岳峙，本郡人也。\n其年北庭马"
+                }
+              },
+              {
+                "citationId": "cit-sheet-yd-01",
+                "sourceId": "sheet-yudu-source",
+                "edition": "crew-hc01",
+                "credit": "剧组换场单 HC-YD-01（地区：榆渡；原稿出处：《榆渡馆志》卷二）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：榆渡"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-01\n场次：榆渡馆前\n地区：榆渡\n原稿出处：《榆渡馆志》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-yd-name",
+              "sourceId": "yudu-zhiguan",
+              "edition": "jia-ye",
+              "credit": "拟造《榆渡馆志》卷二·东关条",
+              "span": {
+                "start": 27,
+                "end": 38,
+                "quote": "榆渡阮馆主阮峥，字岳峙"
+              }
+            },
+            "basisCount": 3
+          }
+        ],
+        "revokedMatches": [],
+        "captionName": null,
+        "disambiguation": null,
+        "rowFingerprint": "3e932dba2af73bcc811913521b6760d9b977f5fc344eb623df86273fa806b551"
+      }
+    },
+    {
+      "id": "X4",
+      "rowFingerprint": "48ec5262fdc57c95b78237740c2d12951efea38c67c7584be6a76eb466361c86",
+      "row": {
+        "id": "X4",
+        "sceneId": "sc-yudu-front",
+        "sceneTitle": "榆渡馆前·春",
+        "cue": {
+          "id": "X4",
+          "at": 6000,
+          "ends": 7600,
+          "form": "narrator",
+          "speaker": null,
+          "text": "阮馆主把新修的馆门打开了。"
+        },
+        "hit": {
+          "start": 0,
+          "end": 3,
+          "quote": "阮馆主"
+        },
+        "originalWord": "阮馆主",
+        "location": {
+          "route": "adjacent-cue",
+          "eventPlace": {
+            "placeId": "place-yudu",
+            "name": "榆渡",
+            "cueId": "X4-place",
+            "span": {
+              "start": 0,
+              "end": 2,
+              "quote": "榆渡"
+            },
+            "role": "event",
+            "evidence": "adjacent"
+          },
+          "speakingPlace": null,
+          "mentions": [],
+          "trace": [
+            {
+              "cueId": "X4-place",
+              "relation": "preceding",
+              "text": "榆渡的春雨刚落过一阵。",
+              "span": {
+                "start": 0,
+                "end": 2,
+                "quote": "榆渡"
+              },
+              "quote": "榆渡"
+            }
+          ],
+          "sheet": {
+            "id": "sheet-yudu-01",
+            "region": "榆渡",
+            "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+          }
+        },
+        "status": "resolved",
+        "via": "region-adjacent",
+        "pointer": {
+          "registrationId": "reg-yudu",
+          "person": {
+            "id": "ruan-zheng",
+            "name": "阮峥"
+          },
+          "region": "榆渡"
+        },
+        "reason": null,
+        "candidates": [
+          {
+            "registrationId": "reg-yudu",
+            "person": {
+              "id": "ruan-zheng",
+              "name": "阮峥"
+            },
+            "year": 822,
+            "region": "榆渡",
+            "habit": "榆渡馆内使用习惯：字幕同句直写“榆渡阮馆主”，或由前一句交代榆渡地点后承接；自报本名时与原文“阮馆主阮峥”互证",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-yudu-01",
+              "region": "榆渡",
+              "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-yd-region",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 18,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 30,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关，授徒三十余人。\n榆渡阮"
+                }
+              },
+              {
+                "citationId": "cit-yd-name",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 27,
+                  "end": 38,
+                  "quote": "榆渡阮馆主阮峥，字岳峙"
+                },
+                "context": {
+                  "start": 15,
+                  "end": 50,
+                  "quote": "于东关，授徒三十余人。\n榆渡阮馆主阮峥，字岳峙，本郡人也。\n其年北庭马"
+                }
+              },
+              {
+                "citationId": "cit-sheet-yd-01",
+                "sourceId": "sheet-yudu-source",
+                "edition": "crew-hc01",
+                "credit": "剧组换场单 HC-YD-01（地区：榆渡；原稿出处：《榆渡馆志》卷二）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：榆渡"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-01\n场次：榆渡馆前\n地区：榆渡\n原稿出处：《榆渡馆志》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-yd-name",
+              "sourceId": "yudu-zhiguan",
+              "edition": "jia-ye",
+              "credit": "拟造《榆渡馆志》卷二·东关条",
+              "span": {
+                "start": 27,
+                "end": 38,
+                "quote": "榆渡阮馆主阮峥，字岳峙"
+              }
+            },
+            "basisCount": 3
+          }
+        ],
+        "revokedMatches": [],
+        "captionName": null,
+        "disambiguation": null,
+        "rowFingerprint": "48ec5262fdc57c95b78237740c2d12951efea38c67c7584be6a76eb466361c86"
+      }
+    },
+    {
+      "id": "X3",
+      "rowFingerprint": "6d7acb8942b2240a4a435549b2cddd6bff3fe89e624ccbc5b86cabbbe72fc1f2",
+      "row": {
+        "id": "X3",
+        "sceneId": "sc-yudu-front",
+        "sceneTitle": "榆渡馆前·春",
+        "cue": {
+          "id": "X3",
+          "at": 8000,
+          "ends": 10400,
+          "form": "dialogue",
+          "speaker": "ruan-zheng",
+          "text": "我在榆渡听说，北庭的阮馆主今年挡了马市的事。"
+        },
+        "hit": {
+          "start": 10,
+          "end": 13,
+          "quote": "阮馆主"
+        },
+        "originalWord": "阮馆主",
+        "location": {
+          "route": "explicit-line",
+          "eventPlace": {
+            "placeId": "place-beiting",
+            "name": "北庭",
+            "cueId": "X3",
+            "span": {
+              "start": 7,
+              "end": 9,
+              "quote": "北庭"
+            },
+            "role": "event",
+            "evidence": "inline"
+          },
+          "speakingPlace": {
+            "placeId": "place-yudu",
+            "name": "榆渡",
+            "cueId": "X3",
+            "span": {
+              "start": 2,
+              "end": 4,
+              "quote": "榆渡"
+            },
+            "role": "speaking",
+            "evidence": "inline"
+          },
+          "mentions": [
+            {
+              "placeId": "place-yudu",
+              "name": "榆渡",
+              "cueId": "X3",
+              "span": {
+                "start": 2,
+                "end": 4,
+                "quote": "榆渡"
+              },
+              "role": "speaking",
+              "evidence": "inline"
+            },
+            {
+              "placeId": "place-beiting",
+              "name": "北庭",
+              "cueId": "X3",
+              "span": {
+                "start": 7,
+                "end": 9,
+                "quote": "北庭"
+              },
+              "role": "event",
+              "evidence": "inline"
+            }
+          ],
+          "trace": [
+            {
+              "cueId": "X3",
+              "relation": "same-cue",
+              "text": "我在榆渡听说，北庭的阮馆主今年挡了马市的事。",
+              "span": {
+                "start": 7,
+                "end": 9,
+                "quote": "北庭"
+              },
+              "quote": "北庭"
+            }
+          ],
+          "sheet": {
+            "id": "sheet-yudu-01",
+            "region": "榆渡",
+            "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+          }
+        },
+        "status": "resolved",
+        "via": "region-explicit",
+        "pointer": {
+          "registrationId": "reg-beiting",
+          "person": {
+            "id": "ruan-xiu",
+            "name": "阮岫"
+          },
+          "region": "北庭"
+        },
+        "reason": null,
+        "candidates": [
+          {
+            "registrationId": "reg-beiting",
+            "person": {
+              "id": "ruan-xiu",
+              "name": "阮岫"
+            },
+            "year": 822,
+            "region": "北庭",
+            "habit": "北庭马市使用习惯：多作“北庭的阮馆主”；榆渡角色转述外地事时，北庭作为事件发生地出现",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-beiting-01",
+              "region": "北庭",
+              "origin": "剧组换场单 HC-BT-02（标地区北庭；原稿出处《北庭识略》马市条）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-bt-region",
+                "sourceId": "beiting-zhilue",
+                "edition": "bing-ben",
+                "credit": "拟造《北庭识略》马市条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 17,
+                  "quote": "昭宁三年，北庭阮馆主阮岫主马市之约"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 29,
+                  "quote": "昭宁三年，北庭阮馆主阮岫主马市之约，护商队东归。\n北庭阮馆"
+                }
+              },
+              {
+                "citationId": "cit-bt-name",
+                "sourceId": "beiting-zhilue",
+                "edition": "bing-ben",
+                "credit": "拟造《北庭识略》马市条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 25,
+                  "end": 36,
+                  "quote": "北庭阮馆主阮岫，字云壑"
+                },
+                "context": {
+                  "start": 13,
+                  "end": 42,
+                  "quote": "马市之约，护商队东归。\n北庭阮馆主阮岫，字云壑，世居庭州。"
+                }
+              },
+              {
+                "citationId": "cit-bt-extra",
+                "sourceId": "beiting-nianpu",
+                "edition": "ding-chao",
+                "credit": "拟造《北庭年谱》昭宁三年六月条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 7,
+                  "end": 22,
+                  "quote": "北庭阮馆主阮岫与商队立约于马市"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 23,
+                  "quote": "昭宁三年六月，北庭阮馆主阮岫与商队立约于马市。"
+                }
+              },
+              {
+                "citationId": "cit-sheet-bt-02",
+                "sourceId": "sheet-bt-source",
+                "edition": "crew-hc02",
+                "credit": "剧组换场单 HC-BT-02（地区：北庭；原稿出处：《北庭识略》马市条）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：北庭"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-02\n场次：北庭马市\n地区：北庭\n原稿出处：《北庭识略》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-bt-name",
+              "sourceId": "beiting-zhilue",
+              "edition": "bing-ben",
+              "credit": "拟造《北庭识略》马市条",
+              "span": {
+                "start": 25,
+                "end": 36,
+                "quote": "北庭阮馆主阮岫，字云壑"
+              }
+            },
+            "basisCount": 4
+          }
+        ],
+        "revokedMatches": [],
+        "captionName": null,
+        "disambiguation": null,
+        "rowFingerprint": "6d7acb8942b2240a4a435549b2cddd6bff3fe89e624ccbc5b86cabbbe72fc1f2"
+      }
+    },
+    {
+      "id": "X5",
+      "rowFingerprint": "c280f37680ce251a2bca7e8a01559a2ca84f4a1d9d88af1a87398ca2d5a2b663",
+      "row": {
+        "id": "X5",
+        "sceneId": "sc-yudu-name",
+        "sceneTitle": "榆渡馆中·自报本名",
+        "cue": {
+          "id": "X5",
+          "at": 2000,
+          "ends": 4600,
+          "form": "dialogue",
+          "speaker": "ruan-zheng",
+          "text": "在下阮峥，榆渡人都叫我阮馆主。"
+        },
+        "hit": {
+          "start": 11,
+          "end": 14,
+          "quote": "阮馆主"
+        },
+        "originalWord": "阮馆主",
+        "location": {
+          "route": "none",
+          "eventPlace": null,
+          "speakingPlace": {
+            "placeId": "place-yudu",
+            "name": "榆渡",
+            "cueId": "X5",
+            "span": null,
+            "role": "speaking",
+            "evidence": "sheet"
+          },
+          "mentions": [
+            {
+              "placeId": "place-yudu",
+              "name": "榆渡",
+              "cueId": "X5",
+              "span": {
+                "start": 5,
+                "end": 7,
+                "quote": "榆渡"
+              },
+              "role": "context",
+              "evidence": "inline"
+            }
+          ],
+          "trace": [],
+          "sheet": {
+            "id": "sheet-yudu-name",
+            "region": "榆渡",
+            "origin": "剧组换场单 HC-YD-03（标地区榆渡；原稿出处《榆渡馆志》阮峥条）"
+          }
+        },
+        "status": "resolved",
+        "via": "name-confirmation",
+        "pointer": {
+          "registrationId": "reg-yudu",
+          "person": {
+            "id": "ruan-zheng",
+            "name": "阮峥"
+          },
+          "region": "榆渡"
+        },
+        "reason": null,
+        "candidates": [
+          {
+            "registrationId": "reg-yudu",
+            "person": {
+              "id": "ruan-zheng",
+              "name": "阮峥"
+            },
+            "year": 822,
+            "region": "榆渡",
+            "habit": "榆渡馆内使用习惯：字幕同句直写“榆渡阮馆主”，或由前一句交代榆渡地点后承接；自报本名时与原文“阮馆主阮峥”互证",
+            "status": "active",
+            "sheet": {
+              "id": "sheet-yudu-01",
+              "region": "榆渡",
+              "origin": "剧组换场单 HC-YD-01（标地区榆渡；原稿出处《榆渡馆志》卷二）"
+            },
+            "basis": [
+              {
+                "citationId": "cit-yd-region",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-region",
+                "span": {
+                  "start": 0,
+                  "end": 18,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关"
+                },
+                "context": {
+                  "start": 0,
+                  "end": 30,
+                  "quote": "昭宁三年春，榆渡阮馆主阮峥设馆于东关，授徒三十余人。\n榆渡阮"
+                }
+              },
+              {
+                "citationId": "cit-yd-name",
+                "sourceId": "yudu-zhiguan",
+                "edition": "jia-ye",
+                "credit": "拟造《榆渡馆志》卷二·东关条",
+                "kind": "primary",
+                "role": "alias-name",
+                "span": {
+                  "start": 27,
+                  "end": 38,
+                  "quote": "榆渡阮馆主阮峥，字岳峙"
+                },
+                "context": {
+                  "start": 15,
+                  "end": 50,
+                  "quote": "于东关，授徒三十余人。\n榆渡阮馆主阮峥，字岳峙，本郡人也。\n其年北庭马"
+                }
+              },
+              {
+                "citationId": "cit-sheet-yd-01",
+                "sourceId": "sheet-yudu-source",
+                "edition": "crew-hc01",
+                "credit": "剧组换场单 HC-YD-01（地区：榆渡；原稿出处：《榆渡馆志》卷二）",
+                "kind": "primary",
+                "role": "sheet-origin",
+                "span": {
+                  "start": 21,
+                  "end": 26,
+                  "quote": "地区：榆渡"
+                },
+                "context": {
+                  "start": 9,
+                  "end": 38,
+                  "quote": "-01\n场次：榆渡馆前\n地区：榆渡\n原稿出处：《榆渡馆志》"
+                }
+              }
+            ],
+            "nameConfirmation": {
+              "citationId": "cit-yd-name",
+              "sourceId": "yudu-zhiguan",
+              "edition": "jia-ye",
+              "credit": "拟造《榆渡馆志》卷二·东关条",
+              "span": {
+                "start": 27,
+                "end": 38,
+                "quote": "榆渡阮馆主阮峥，字岳峙"
+              }
+            },
+            "basisCount": 3
+          }
+        ],
+        "revokedMatches": [],
+        "captionName": {
+          "span": {
+            "start": 2,
+            "end": 4,
+            "quote": "阮峥"
+          },
+          "name": "阮峥",
+          "personId": "ruan-zheng"
+        },
+        "disambiguation": {
+          "citationId": "cit-yd-name",
+          "sourceId": "yudu-zhiguan",
+          "edition": "jia-ye",
+          "credit": "拟造《榆渡馆志》卷二·东关条",
+          "span": {
+            "start": 27,
+            "end": 38,
+            "quote": "榆渡阮馆主阮峥，字岳峙"
+          }
+        },
+        "rowFingerprint": "c280f37680ce251a2bca7e8a01559a2ca84f4a1d9d88af1a87398ca2d5a2b663"
+      }
+    }
+  ],
+  "fingerprint": "0447b04c74257a23d907c2483ea70d25d22f3238863565f0fd1586b592e2b33e"
+}
